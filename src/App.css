@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #121212;
+  color: #e0e0e0;
+  font-family: Arial, sans-serif;
+  color-scheme: dark;
+}
+
+.container {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+}
+
+h1 {
+  margin: 0 0 20px;
+  text-align: center;
+  color: #fff;
+}
+
+/* Add form */
+form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+input,
+select {
+  padding: 8px;
+  border: 1px solid #444;
+  border-radius: 4px;
+  background: #2a2a2a;
+  color: #e0e0e0;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #888;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #4a90d9;
+  border-color: transparent;
+}
+
+form input,
+li input {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Buttons */
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  background: #3a7bd5;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4f8fe8;
+}
+
+/* Empty message */
+.container > p {
+  text-align: center;
+  color: #888;
+}
+
+/* Task list */
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0;
+  border-bottom: 1px solid #333;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+li div {
+  flex: 1;
+}
+
+li p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #999;
+}
+
+/* Delete button: only in view mode, where a div comes first */
+li > div ~ button:last-of-type {
+  background: #c0392b;
+}
+
+li > div ~ button:last-of-type:hover {
+  background: #e74c3c;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+  .container {
+    margin: 0;
+    border: none;
+    border-radius: 0;
+  }
+
+  form,
+  li {
+    flex-wrap: wrap;
+  }
+}
